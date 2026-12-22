@@ -76,7 +76,7 @@ flowchart TD
         AuthBP["auth_bp (/login, /signup, /logout)"]
         StudentBP["student_bp (/student/*)"]
         TeacherBP["teacher_bp (/teacher/*)"]
-        ORM[("SQLite + SQLAlchemy ORM (edusmart.db)")]
+        ORM[("SQLite + SQLAlchemy ORM - edusmart.db")]
     end
 
     subgraph AIVision["AI, Vision & External Services"]
@@ -87,23 +87,23 @@ flowchart TD
     end
 
     Landing --> AuthBP
-    StudentUI -->|"AJAX Save & Submit"| StudentBP
-    Webcam -->|"POST /student/analyze_frame"| StudentBP
+    StudentUI -->|AJAX Save and Submit| StudentBP
+    Webcam -->|POST /student/analyze_frame| StudentBP
 
-    StudentBP -->|"Decode Frame (OpenCV)"| YOLO
-    StudentBP -->|"Facial Landmarks"| FaceMesh
-    YOLO -->|"Person & Phone Alerts"| StudentBP
-    FaceMesh -->|"Gaze Deflection Check"| StudentBP
+    StudentBP -->|Decode Frame - OpenCV| YOLO
+    StudentBP -->|Facial Landmarks| FaceMesh
+    YOLO -->|Person and Phone Alerts| StudentBP
+    FaceMesh -->|Gaze Deflection Check| StudentBP
 
-    StudentBP -->|"Missed Questions"| Gemini
-    Gemini -->|"Topics, Notes & Follow-Up MCQs"| StudentBP
-    StudentBP -->|"Topic Search"| YouTube
-    YouTube -->|"Video Metadata"| StudentBP
-    StudentBP -->|"Summarize Video"| Gemini
+    StudentBP -->|Missed Questions| Gemini
+    Gemini -->|Topics, Notes and Follow-Up MCQs| StudentBP
+    StudentBP -->|Topic Search| YouTube
+    YouTube -->|Video Metadata| StudentBP
+    StudentBP -->|Summarize Video| Gemini
 
     AuthBP --> ORM
-    StudentBP -->|"Logs, Attempts & Follow-Ups"| ORM
-    TeacherBP -->|"Cohort Reports & Metrics"| ORM
+    StudentBP -->|Logs, Attempts and Follow-Ups| ORM
+    TeacherBP -->|Cohort Reports and Metrics| ORM
     ORM --> TeacherUI
 
     style Client fill:#eef2ff,stroke:#4338ca,stroke-width:2px,color:#1e1b4b
