@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:2563eb,100:06b6d4&height=210&section=header&text=EduSmart&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI-Proctored%20Assessments%20%26%20Adaptive%20Remedial%20Learning&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="EduSmart Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:2563eb,100:06b6d4&height=210&section=header&text=EduSmart&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI-Proctored%20Assessments%20and%20Adaptive%20Remedial%20Learning&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="EduSmart Banner" />
 
   <br />
 
@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/Flask-3.1.1-0F172A?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
     <img src="https://img.shields.io/badge/YOLOv8-Ultralytics-06B6D4?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLOv8" />
     <img src="https://img.shields.io/badge/MediaPipe-Face%20Mesh-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
-    <img src="https://img.shields.io/badge/Google%20Gemini-2.5%20%2F%202.0%20Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+    <img src="https://img.shields.io/badge/Google%20Gemini-2.5%20%20%202.0%20Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
     <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
     <img src="https://img.shields.io/badge/SQLAlchemy-SQLite-2563EB?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLAlchemy SQLite" />
   </p>
@@ -127,7 +127,7 @@ flowchart TD
 | **Auth & Forms** | ![Flask-Login](https://img.shields.io/badge/Flask--Login-0.6.3-2563EB?style=flat-square) ![WTForms](https://img.shields.io/badge/Flask--WTF-1.2.2-1D4ED8?style=flat-square) | Role-based session management (`student` / `teacher`) and form handling |
 | **Database & Migrations** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0.41-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-Flask--Migrate-003B57?style=flat-square&logo=sqlite&logoColor=white) | Relational schema for users, classes, tests, proctoring logs, analytics, and follow-ups |
 | **Computer Vision** | ![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8n-06B6D4?style=flat-square&logo=yolo&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-cv2-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-Face%20Mesh-0097A7?style=flat-square) | Real-time person/phone detection and 3D eye-gaze tracking on webcam frames |
-| **Generative AI** | ![Gemini](https://img.shields.io/badge/Google%20GenAI-Gemini%202.5%20%2F%202.0%20Flash-4285F4?style=flat-square&logo=googlegemini&logoColor=white) | Weak-topic extraction, revision notes, video summaries, and remedial MCQ synthesis |
+| **Generative AI** | ![Gemini](https://img.shields.io/badge/Google%20GenAI-Gemini%202.5%20%20%202.0%20Flash-4285F4?style=flat-square&logo=googlegemini&logoColor=white) | Weak-topic extraction, revision notes, video summaries, and remedial MCQ synthesis |
 | **Media & HTTP** | ![YouTube](https://img.shields.io/badge/YouTube-Data%20API%20v3-FF0000?style=flat-square&logo=youtube&logoColor=white) ![Requests](https://img.shields.io/badge/Requests-HTTP-2563EB?style=flat-square) | Curated educational video lookup for weak topics |
 | **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.2-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-Canvas%20%26%20Fetch-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Responsive exam arena, countdown timer, webcam capture, and educator analytics |
 
