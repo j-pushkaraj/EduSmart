@@ -1,285 +1,266 @@
 <div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:2563eb,100:06b6d4&height=210&section=header&text=EduSmart&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI-Proctored%20Assessments%20%26%20Adaptive%20Remedial%20Learning&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="EduSmart Banner" />
 
-# 🎓 EduSmart
+  <br />
 
-### **Next-Generation AI-Powered Proctoring & Adaptive Remedial Learning Platform**
+  <!-- Tech Stack Badges -->
+  <p>
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Flask-3.1.1-0F172A?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+    <img src="https://img.shields.io/badge/YOLOv8-Ultralytics-06B6D4?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLOv8" />
+    <img src="https://img.shields.io/badge/MediaPipe-Face%20Mesh-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
+    <img src="https://img.shields.io/badge/Google%20Gemini-2.5%20%2F%202.0%20Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+    <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+    <img src="https://img.shields.io/badge/SQLAlchemy-SQLite-2563EB?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLAlchemy SQLite" />
+  </p>
 
-[![Python Version](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![Flask](https://img.shields.io/badge/Flask-3.1.1-000000?style=for-the-badge&logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![YOLOv8](https://img.shields.io/badge/YOLOv8-Ultralytics-00FFFF?style=for-the-badge&logo=yolo&logoColor=black)](https://github.com/ultralytics/ultralytics)
-[![Google Gemini](https://img.shields.io/badge/Google%20Gemini-2.5%20Flash-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/)
-[![OpenCV](https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)](https://opencv.org/)
-[![SQLite / SQLAlchemy](https://img.shields.io/badge/Database-SQLAlchemy%20%7C%20SQLite-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlalchemy.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+  <!-- GitHub Dynamic Badges -->
+  <p>
+    <img src="https://img.shields.io/github/stars/j-pushkaraj/EduSmart?style=for-the-badge&color=4338ca&logo=github" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/forks/j-pushkaraj/EduSmart?style=for-the-badge&color=2563eb&logo=github" alt="GitHub Forks" />
+    <img src="https://img.shields.io/github/repo-size/j-pushkaraj/EduSmart?style=for-the-badge&color=0891b2" alt="Repo Size" />
+    <img src="https://img.shields.io/github/last-commit/j-pushkaraj/EduSmart?style=for-the-badge&color=06b6d4" alt="Last Commit" />
+  </p>
 
-<br/>
-
-**EduSmart** bridges the critical gap between academic integrity and personalized education. It combines **real-time computer vision proctoring (YOLOv8 + MediaPipe)** with an **autonomous LLM remedial learning engine (Google Gemini 2.5 Flash)** to ensure fair examination while transforming student mistakes into customized growth pathways.
-
-<p align="center">
-  <a href="#-key-features">Key Features</a> •
-  <a href="#-system-architecture">Architecture</a> •
-  <a href="#-tech-stack">Tech Stack</a> •
-  <a href="#-getting-started">Getting Started</a> •
-  <a href="#-project-structure">Project Structure</a> •
-  <a href="#-author--acknowledgements">Author</a>
-</p>
-
----
-
+  <!-- Quick Anchor Nav Bar -->
+  <p>
+    <a href="#overview"><strong>Overview</strong></a> •
+    <a href="#features"><strong>Features</strong></a> •
+    <a href="#architecture"><strong>Architecture</strong></a> •
+    <a href="#tech-stack"><strong>Tech Stack</strong></a> •
+    <a href="#getting-started"><strong>Getting Started</strong></a> •
+    <a href="#structure"><strong>Structure</strong></a> •
+    <a href="#routes"><strong>Routes</strong></a>
+  </p>
 </div>
 
+---
+
+<a id="overview"></a>
 ## 🌟 Overview
 
-Traditional online assessment platforms face two major flaws:
-1. **Integrity Vulnerabilities:** High rates of unauthorized assistance, absent candidates, or unmonitored tab-switching.
-2. **Broken Feedback Loops:** Students receive a cold score without actionable, personalized remediation to master weak concepts.
+**EduSmart** is a full-stack **AI-proctored online examination and adaptive remedial learning platform** built with Flask, Computer Vision, and Google Gemini. It unifies classroom management, real-time exam integrity monitoring, and post-test personalized remediation into a single closed-loop learning workflow.
 
-**EduSmart** solves both ends of this spectrum:
-- **During the Test:** Runs an intelligent, browser-streamed proctoring pipeline that detects face absence, multi-person presence, smartphones, gaze deflection, and tab-switching.
-- **After the Test:** Instantly analyzes test attempt gaps, uses **Gemini 2.5 Flash** to identify granular weak topics, generates tailored revision notes and mnemonic tricks, curates relevant YouTube video tutorials, and compiles a targeted **remedial follow-up assignment**.
+- **During Assessments:** Streams webcam frames every `1.5s` to a Flask backend powered by **YOLOv8n** (`yolov8n.pt`) and **MediaPipe Face Mesh** to detect candidate absence, multiple people, mobile phones, and off-screen eye gaze — issuing debounced warnings and auto-submitting after 5 violations.
+- **After Assessments:** Diagnoses incorrect and unattempted questions using **Google Gemini (`gemini-2.5-flash` & `gemini-2.0-flash`)** to extract weak topics, generate concise 5-bullet study notes, curate **YouTube Data API v3** video lessons with 2-line AI summaries, and build customized follow-up MCQ assignments that track measurable mastery improvement.
 
 ---
 
-## 🚀 Key Features
+<a id="features"></a>
+## ✨ Key Features
 
-### 🛡️ 1. Intelligent AI Proctoring Engine
-* **Real-time Object & Person Detection:** Powered by `YOLOv8n`, running low-latency inference on streamed webcam frames to detect unauthorized devices (mobile phones) and unpermitted persons.
-* **Eye Gaze & Head Orientation:** Uses `MediaPipe Face Mesh` to compute 3D facial landmark geometry and detect persistent off-screen gaze.
-* **Presence & Focus Verification:** Alerts on candidate absence, multi-face presence, and browser tab/window focus losses.
-* **Proctoring Audit Trail:** Generates non-intrusive on-screen warnings and logs comprehensive session metrics (`ProctoringLog`, `StressLog`, `ProctoringSummary`) for educators.
-
-### 🧠 2. Adaptive AI Remediation (Gemini 2.5 Flash)
-* **Weak Concept Extraction:** Automatically parses incorrect/unattempted test questions to diagnose exact weak learning nodes.
-* **AI-Generated Revision Notes & Memory Tricks:** Produces bite-sized revision cards with mnemonics (`TopicNote`, `TopicTrick`) to aid concept retention.
-* **Contextual Video Curation:** Integrates with the **YouTube Data API v3** to retrieve top-rated video lessons, paired with Gemini-generated 2-line executive summaries.
-* **Personalized Follow-Up Assignments:** Automatically drafts a remedial quiz tailored specifically to the topics the student struggled with.
-
-### 👨‍🏫 3. Comprehensive Educator Dashboard
-* **Curriculum & Class Management:** Create classrooms, manage student enrollments, organize chapters, and design tests with granular scoring options.
-* **Deep Analytics & Reports:** Real-time visibility into class-wide performance metrics, topic-level difficulty drop-offs, and student radar charts.
-* **Proctoring Integrity Review:** View per-student proctoring alerts, timeline violations, and camera violation logs before grading or releasing scores.
-
-### 🎓 4. Frictionless Student Experience
-* **Distraction-Free Test Arena:** Sleek, accessible UI designed for optimal focus with gentle non-intrusive proctoring status prompts.
-* **Interactive Post-Test Diagnostic Review:** Instant test post-mortem displaying what went wrong, why, and how to improve.
-* **Remedial Assignment Workspace:** Complete targeted follow-up tasks to demonstrate mastery over previously failed concepts.
+| Pillar | Capability | Implementation Details |
+| :--- | :--- | :--- |
+| 🛡️ **Real-Time AI Proctoring** | Live Webcam Integrity Engine | Streams base64 JPEG frames to `/student/analyze_frame`; runs `YOLOv8n` (`person`, `cell phone`) and `MediaPipe Face Mesh` eye-gaze checks with `ProctoringLog` persistence and 5-strike auto-submit. |
+| 🧠 **Gemini Weak-Topic Remediation** | Automated Post-Test Diagnostics | Uses `gemini-2.5-flash` to identify granular weak concepts for missed questions and synthesize 5-bullet intuitive revision notes persisted per `Topic`. |
+| 🎬 **Smart Video Curation** | YouTube API + AI Executive Summaries | Queries YouTube Data API v3 for top topic tutorials, embeds video previews, and summarizes educational value in 2 lines via Gemini (`RecommendedVideo`). |
+| 🎯 **Adaptive Follow-Up Quizzes** | Targeted Mastery Verification | Generates fresh per-topic remedial MCQs (`gemini-2.0-flash`) complete with difficulty labels and AI hints (`FollowupAssignment`), then computes post-remediation improvement scores. |
+| 🏫 **Classroom & Exam Arena** | End-to-End Assessment Workflow | Join-code classrooms, chapter hierarchies, timed tests with live countdown, AJAX answer auto-save, mark-for-review navigator, and question palette status tracking. |
+| 📊 **Educator Analytics Suite** | Class & Test Performance Intelligence | Computes average/high/low scores, learner categorization (`Fast`, `Average`, `Slow`), non-attempt tracking, improvement deltas, and remaining weak topics across the cohort. |
 
 ---
 
+<a id="architecture"></a>
 ## 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
-    subgraph Client["🖥️ Client (Browser / Jinja2 UI)"]
-        UI_Student["Student Assessment Portal"]
-        UI_Teacher["Teacher Analytics Dashboard"]
-        WebcamStream["Webcam Frame Capture (Base64)"]
+    subgraph Client["Client Layer (Browser + Bootstrap 5)"]
+        Landing["Landing & Auth Portal"]
+        StudentUI["Student Test Arena & Review UI"]
+        Webcam["Webcam Canvas Streamer (1.5s interval)"]
+        TeacherUI["Teacher Class & Analytics Dashboard"]
     end
 
-    subgraph Server["⚡ Flask Backend Application"]
-        Auth["Auth Blueprint (Flask-Login)"]
-        StudentRoute["Student Blueprint (/student/*)"]
-        TeacherRoute["Teacher Blueprint (/teacher/*)"]
-        DB[(SQLite / SQLAlchemy ORM)]
+    subgraph FlaskApp["Flask Backend (app.py + Blueprints)"]
+        AuthBP["auth_bp (/login, /signup, /logout)"]
+        StudentBP["student_bp (/student/*)"]
+        TeacherBP["teacher_bp (/teacher/*)"]
+        ORM[("SQLite + SQLAlchemy ORM (edusmart.db)")]
     end
 
-    subgraph AI_Engines["🤖 AI & Vision Services"]
-        YOLO["YOLOv8 Object Detection (Ultralytics)"]
-        Mesh["MediaPipe Face Mesh (Gaze Estimation)"]
-        Gemini["Google Gemini 2.5 Flash API"]
+    subgraph AIVision["AI, Vision & External Services"]
+        YOLO["YOLOv8n Object Detector (yolov8n.pt)"]
+        FaceMesh["MediaPipe Face Mesh (Eye Gaze)"]
+        Gemini["Google Gemini API (2.5-flash & 2.0-flash)"]
         YouTube["YouTube Data API v3"]
     end
 
-    UI_Student -->|Auth Requests| Auth
-    UI_Student -->|Test Submissions & Answers| StudentRoute
-    WebcamStream -->|POST /student/analyze_frame| StudentRoute
+    Landing --> AuthBP
+    StudentUI -->|"AJAX Save & Submit"| StudentBP
+    Webcam -->|"POST /student/analyze_frame"| StudentBP
 
-    StudentRoute -->|Inference Frame| YOLO
-    StudentRoute -->|Facial Landmarks| Mesh
-    YOLO -->|Mobile / Person Detections| StudentRoute
-    Mesh -->|Gaze Deflection Metrics| StudentRoute
+    StudentBP -->|"Decode Frame (OpenCV)"| YOLO
+    StudentBP -->|"Facial Landmarks"| FaceMesh
+    YOLO -->|"Person & Phone Alerts"| StudentBP
+    FaceMesh -->|"Gaze Deflection Check"| StudentBP
 
-    StudentRoute -->|Wrong Answers Analysis| Gemini
-    Gemini -->|Weak Topics, Notes & Tricks| StudentRoute
-    StudentRoute -->|Search Topic Videos| YouTube
-    YouTube -->|Video Metadata| StudentRoute
-    StudentRoute -->|Summarize Video| Gemini
+    StudentBP -->|"Missed Questions"| Gemini
+    Gemini -->|"Topics, Notes & Follow-Up MCQs"| StudentBP
+    StudentBP -->|"Topic Search"| YouTube
+    YouTube -->|"Video Metadata"| StudentBP
+    StudentBP -->|"Summarize Video"| Gemini
 
-    StudentRoute -->|Persist Logs, Scores & Assignments| DB
-    TeacherRoute -->|Query Analytics & Proctoring Summaries| DB
-    DB -->|Render Insights| UI_Teacher
+    AuthBP --> ORM
+    StudentBP -->|"Logs, Attempts & Follow-Ups"| ORM
+    TeacherBP -->|"Cohort Reports & Metrics"| ORM
+    ORM --> TeacherUI
+
+    style Client fill:#eef2ff,stroke:#4338ca,stroke-width:2px,color:#1e1b4b
+    style FlaskApp fill:#eff6ff,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+    style AIVision fill:#ecfeff,stroke:#06b6d4,stroke-width:2px,color:#164e63
+    style ORM fill:#dbeafe,stroke:#1d4ed8,stroke-width:2px,color:#1e3a8a
+    style YOLO fill:#cffafe,stroke:#0891b2,stroke-width:2px,color:#164e63
+    style FaceMesh fill:#cffafe,stroke:#0891b2,stroke-width:2px,color:#164e63
+    style Gemini fill:#e0e7ff,stroke:#4338ca,stroke-width:2px,color:#312e81
+    style YouTube fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
 ```
 
 ---
 
+<a id="tech-stack"></a>
 ## 🛠️ Tech Stack
 
-| Domain | Technologies & Libraries |
-| :--- | :--- |
-| **Backend Framework** | Flask 3.1, Jinja2, Werkzeug, Flask-Login, Flask-WTF, Flask-Migrate |
-| **Database & ORM** | SQLite, SQLAlchemy 2.0 |
-| **Computer Vision** | YOLOv8 (`ultralytics`), OpenCV (`opencv-python-headless`), MediaPipe |
-| **Generative AI** | Google Gemini 2.5 Flash (`google-genai`), Prompt Engineering |
-| **External APIs** | YouTube Data API v3 |
-| **Frontend** | HTML5, Modern CSS3, JavaScript (Fetch API, Canvas/Webcam Streaming) |
+| Layer | Technology | Purpose |
+| :--- | :--- | :--- |
+| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-3.1.1-0F172A?style=flat-square&logo=flask&logoColor=white) ![Jinja2](https://img.shields.io/badge/Jinja2-3.1.6-B41717?style=flat-square&logo=jinja&logoColor=white) | Blueprint-modular HTTP server, templating, and REST/AJAX endpoints |
+| **Auth & Forms** | ![Flask-Login](https://img.shields.io/badge/Flask--Login-0.6.3-2563EB?style=flat-square) ![WTForms](https://img.shields.io/badge/Flask--WTF-1.2.2-1D4ED8?style=flat-square) | Role-based session management (`student` / `teacher`) and form handling |
+| **Database & Migrations** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0.41-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-Flask--Migrate-003B57?style=flat-square&logo=sqlite&logoColor=white) | Relational schema for users, classes, tests, proctoring logs, analytics, and follow-ups |
+| **Computer Vision** | ![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8n-06B6D4?style=flat-square&logo=yolo&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-cv2-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-Face%20Mesh-0097A7?style=flat-square) | Real-time person/phone detection and 3D eye-gaze tracking on webcam frames |
+| **Generative AI** | ![Gemini](https://img.shields.io/badge/Google%20GenAI-Gemini%202.5%20%2F%202.0%20Flash-4285F4?style=flat-square&logo=googlegemini&logoColor=white) | Weak-topic extraction, revision notes, video summaries, and remedial MCQ synthesis |
+| **Media & HTTP** | ![YouTube](https://img.shields.io/badge/YouTube-Data%20API%20v3-FF0000?style=flat-square&logo=youtube&logoColor=white) ![Requests](https://img.shields.io/badge/Requests-HTTP-2563EB?style=flat-square) | Curated educational video lookup for weak topics |
+| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.2-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-Canvas%20%26%20Fetch-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Responsive exam arena, countdown timer, webcam capture, and educator analytics |
 
 ---
 
-## 📂 Project Structure
+<a id="getting-started"></a>
+## 🚀 Getting Started
 
-```text
-EduSmart/
-├── app.py                  # Core application entry point & blueprint registration
-├── models.py               # SQLAlchemy database schemas (Users, Tests, Logs, Topics, etc.)
-├── extensions.py           # Shared database/migration extensions
-├── requirements.txt        # Python dependency manifest
-├── yolov8n.pt              # YOLOv8 pre-trained nano weights
-├── instance/               # SQLite database instance
-├── migrations/             # Flask-Migrate database migration scripts
-├── routes/
-│   ├── auth.py             # User authentication (Login, Register, Session management)
-│   ├── student.py          # Student test-taking, AI proctoring & Gemini remediation
-│   └── teacher.py          # Teacher classroom, test creation & analytics dashboards
-├── static/
-│   ├── css/                # Custom styling & responsive layouts
-│   └── js/                 # Client-side scripts (camera capture, proctoring streamer)
-└── templates/
-    ├── base.html           # Master layout template
-    ├── landing.html        # Public homepage
-    ├── login.html / signup.html
-    ├── student/            # Student portal templates
-    │   ├── dashboard.html
-    │   ├── start_test.html
-    │   ├── review_test.html
-    │   └── followup_assignment.html
-    └── teacher/            # Teacher portal templates
-        ├── dashboard.html
-        ├── create_test.html
-        ├── test_analytics.html
-        └── student_report.html
-```
+### Prerequisites
+- **Python 3.10+**
+- Webcam-enabled browser (for live exam proctoring)
+- A **Google Gemini API Key** ([Google AI Studio](https://aistudio.google.com/))
+- A **YouTube Data API v3 Key** ([Google Cloud Console](https://console.cloud.google.com/))
 
----
-
-## ⚡ Getting Started
-
-Follow these steps to set up and run EduSmart locally.
-
-### 1️⃣ Prerequisites
-- **Python 3.10+** installed
-- A modern web browser with **Webcam permissions** enabled
-- A **Google Gemini API Key** ([Get one here](https://aistudio.google.com/))
-- A **YouTube Data API v3 Key** ([Get one from Google Cloud Console](https://console.cloud.google.com/))
-
-### 2️⃣ Clone the Repository
+### 1. Clone the Repository
 ```bash
 git clone https://github.com/j-pushkaraj/EduSmart.git
 cd EduSmart
 ```
 
-### 3️⃣ Create and Activate a Virtual Environment
+### 2. Create & Activate a Virtual Environment
 ```bash
-# macOS / Linux
 python3 -m venv venv
-source venv/bin/activate
-
-# Windows (Command Prompt / PowerShell)
-# venv\Scripts\activate
+source venv/bin/activate      # macOS / Linux
+# venv\Scripts\activate       # Windows
 ```
 
-### 4️⃣ Install Dependencies
+### 3. Install Dependencies
+Install the core web packages from `requirements.txt`, plus the AI, vision, and migration packages imported by `app.py` and `routes/student.py`:
 ```bash
 pip install --upgrade pip
 pip install -r requirements.txt
+pip install Flask-Migrate python-dotenv requests opencv-python numpy mediapipe ultralytics google-genai
 ```
 
-### 5️⃣ Configure Environment Variables
-Create a `.env` file in the root directory:
+### 4. Configure Environment Variables
+Create a `.env` file in the repository root:
 ```env
-# Google Gemini API
 GEMINI_API_KEY=your_gemini_api_key_here
-
-# YouTube Data API
-YOUTUBE_API_KEY=your_youtube_api_key_here
-
-# Flask Secret Key
-SECRET_KEY=your_super_secret_development_key
+YOUTUBE_API_KEY=your_youtube_data_api_v3_key_here
 ```
 
-### 6️⃣ Run Database Migrations & Start the App
+### 5. Launch the Application
+`app.py` automatically creates SQLite tables (`edusmart.db`) on startup:
 ```bash
-# Start the Flask development server
 python app.py
 ```
+Open your browser at **`http://127.0.0.1:5000`**.
 
-The application will be live at:
+> [!NOTE]
+> `yolov8n.pt` (pre-trained Ultralytics YOLOv8 nano weights) is included in the repository root and loaded lazily on the first proctoring frame.
+
+---
+
+<a id="structure"></a>
+## 📂 Project Structure
+
+```text
+EduSmart/
+├── app.py                              # Flask app setup, SQLite/Migrate/Login init & blueprints
+├── extensions.py                       # Shared SQLAlchemy & LoginManager instances
+├── models.py                           # 17 ORM models (User, Class, Test, ProctoringLog, Topic, FollowupAssignment, ...)
+├── requirements.txt                    # Core Flask & SQLAlchemy dependencies
+├── yolov8n.pt                          # Pre-trained YOLOv8 nano weights for proctoring
+├── migrations/                         # Alembic / Flask-Migrate schema migrations
+│   └── versions/
+│       └── 22fca83fb8e0_initial_migration.py
+├── routes/
+│   ├── auth.py                         # Signup, login, logout (role-based redirect)
+│   ├── student.py                      # Exam arena, AJAX saving, YOLO/MediaPipe proctoring, Gemini remediation
+│   └── teacher.py                      # Class/chapter/test CRUD & detailed cohort analytics
+├── static/
+│   ├── css/                            # base.css, landing.css, login.css, signup.css
+│   └── videos/
+│       └── landing_video.mp4           # Hero landing background video
+└── templates/
+    ├── base.html                       # Master layout
+    ├── landing.html                    # Public homepage
+    ├── login.html / signup.html        # Authentication views
+    ├── student/                        # dashboard, class_detail, start_test, review_test, followup_assignment
+    └── teacher/                        # dashboard, create_class, view_class, create_chapter, create_test,
+                                        # manage_test, class_students, class_analytics, test_analytics,
+                                        # followup_analytics, student_report, view_students
 ```
-👉 http://127.0.0.1:5000
-```
 
 ---
 
-## 🧪 Usage Guide
+<a id="routes"></a>
+## 🗺️ Routes & Database Modules
 
-### 👨‍🏫 Teacher Flow
-1. **Sign Up / Login** as an Educator.
-2. **Create a Classroom** and share the class code with your students.
-3. **Draft a Test:** Add questions, multiple-choice options, correct answers, and duration.
-4. **Inspect Performance:** Navigate to the Analytics tab after test completion to review individual scores, class distribution, and AI Proctoring violation audit trails.
+<details>
+<summary><strong>Click to expand Blueprint Routes & Core Data Models</strong></summary>
 
-### 🎓 Student Flow
-1. **Sign Up / Login** as a Student and enroll in your teacher's class.
-2. **Enter the Test Arena:** Grant camera permissions for AI-assisted proctoring.
-3. **Take the Test:** Answer questions while the AI ensures environment compliance.
-4. **Access Personalized Diagnostic Report:**
-   - View detailed score post-mortem.
-   - Read AI-generated notes and tricks for topics answered incorrectly.
-   - Watch recommended YouTube tutorials with Gemini AI summaries.
-   - Complete the **Follow-up Assignment** to validate your understanding.
+### Application Routes
 
----
+| Blueprint | Endpoint | Methods | Description |
+| :--- | :--- | :--- | :--- |
+| **Core** | `/` | `GET` | Public landing page |
+| **Auth** | `/signup`, `/login`, `/logout` | `GET`, `POST` | Account registration, login (username or email), role-based redirect |
+| **Student** | `/student/dashboard` | `GET` | Enrolled classes and per-test attempt status |
+| **Student** | `/student/join_class` | `POST` | Join a classroom using a unique `join_code` |
+| **Student** | `/student/class/<class_id>` | `GET` | View class chapters, tests, and assignments |
+| **Student** | `/student/start_test/<test_id>/<question_index>` | `GET`, `POST` | Timed proctored test arena with navigator & timer |
+| **Student** | `/student/ajax_save_answer/<test_id>/<question_index>` | `POST` | Asynchronous save, mark-for-review, clear, and submit |
+| **Student** | `/student/analyze_frame` | `POST` | YOLOv8n + MediaPipe frame analysis, logging & 5-strike auto-submit |
+| **Student** | `/student/review_test/<attempt_id>` | `GET` | Gemini weak-topic extraction, 5-bullet notes & YouTube curation |
+| **Student** | `/student/mark_review_done/<attempt_id>` | `POST` | Record completed topic reviews in `StudentReview` |
+| **Student** | `/student/followup_assignment/<attempt_id>` | `GET`, `POST` | Generate & grade adaptive Gemini follow-up MCQs |
+| **Teacher** | `/teacher/dashboard` | `GET` | Overview of classes created by the educator |
+| **Teacher** | `/teacher/class/create` | `GET`, `POST` | Create a new classroom with a unique join code |
+| **Teacher** | `/teacher/class/<class_id>` | `GET` | Class roster, chapters, and test score summaries |
+| **Teacher** | `/teacher/class/<class_id>/create_chapter` | `GET`, `POST` | Add curriculum chapters to a class |
+| **Teacher** | `/teacher/chapter/<chapter_id>/create_test` | `GET`, `POST` | Schedule a test with start/end windows, duration & max score |
+| **Teacher** | `/teacher/test/<test_id>/manage` | `GET`, `POST` | Add, edit (`/question/<id>/edit`), or delete (`/question/<id>/delete`) MCQs |
+| **Teacher** | `/teacher/class/<class_id>/students` | `GET` | Per-student attempt totals, average scores, weak & strong topics |
+| **Teacher** | `/teacher/class/<class_id>/analytics` | `GET` | Class-level average score, weakest topic & non-attempt list |
+| **Teacher** | `/teacher/test/<test_id>/analytics` | `GET` | Full cohort report: learner tiers, follow-up improvement & weak topics |
 
-## 🔒 Security & Privacy Notice
+### Key SQLAlchemy Models (`models.py`)
+`User` • `Class` • `StudentClass` • `Chapter` • `Test` • `Question` • `TestAttempt` • `StudentAnswer` • `Assignment` • `AssignmentSubmission` • `StudentAnalytics` • `ProctoringLog` • `StressLog` • `ProctoringSummary` • `Topic` • `FollowupAssignment` • `RecommendedVideo` • `TopicNote` • `TopicTrick` • `StudentReview`
 
-- **Local Inference:** Video frames sent to `/student/analyze_frame` are processed in-memory via OpenCV/YOLO and are **not** stored permanently on disk, respecting student privacy.
-- **Environment Isolation:** Sensitive API tokens are kept strictly inside `.env` configurations and never hardcoded in client scripts.
-
----
-
-## 🗺️ Roadmap
-
-- [ ] Multi-modal question types (diagram recognition & formula input)
-- [ ] Audio anomaly detection (speech / background whispering detection)
-- [ ] Exportable PDF analytics reports for parents and administrators
-- [ ] LMS Integration via LTI (Canvas, Moodle, Google Classroom)
-
----
-
-## 🤝 Contributing
-
-Contributions make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**!
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
-
-## 📄 License
-
-Distributed under the **MIT License**. See `LICENSE` for more information.
+</details>
 
 ---
 
 ## 👤 Author
 
-**Pushkaraj Joshi**
-- GitHub: [@j-pushkaraj](https://github.com/j-pushkaraj)
-- Project Repository: [EduSmart](https://github.com/j-pushkaraj/EduSmart)
-
 <div align="center">
-  <sub>Built with ❤️ using Flask, YOLOv8, and Google Gemini</sub>
+  <strong>Pushkaraj Joshi</strong><br />
+  <a href="https://github.com/j-pushkaraj">
+    <img src="https://img.shields.io/badge/GitHub-j--pushkaraj-4338ca?style=for-the-badge&logo=github&logoColor=white" alt="Pushkaraj Joshi GitHub" />
+  </a>
+
+  <br /><br />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:2563eb,100:06b6d4&height=110&section=footer" width="100%" alt="EduSmart Footer" />
 </div>
