@@ -1,25 +1,29 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:090a0f,55:111827,100:1e293b&height=175&section=header&text=EduSmart&fontSize=38&fontColor=f8fafc&fontAlignY=42&desc=AI-Proctored%20Assessments%20and%20Adaptive%20Remedial%20Learning&descColor=94a3b8&descAlignY=66&descSize=15&animation=fadeIn" width="100%" alt="EduSmart Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:2563eb,100:06b6d4&height=210&section=header&text=EduSmart&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=AI-Proctored%20Assessments%20and%20Adaptive%20Remedial%20Learning&descAlignY=60&descSize=17&animation=fadeIn" width="100%" alt="EduSmart Banner" />
+  <p>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=34&lines=Real-Time+Webcam+Proctoring+with+YOLOv8n+and+MediaPipe;Google+Gemini+Weak-Topic+Diagnostics+and+Study+Notes;Automated+YouTube+Curation+and+Closed-Loop+Follow-Up+MCQs" alt="Animated Highlights" />
+  </p>
+
 
   <br />
 
   <!-- Tech Stack Badges -->
   <p>
-    <img src="https://img.shields.io/badge/Python-3.10%2B-1E293B?logo=python&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Python" />
-    <img src="https://img.shields.io/badge/Flask-3.1.1-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Flask" />
-    <img src="https://img.shields.io/badge/YOLOv8-Ultralytics-1E293B?logo=yolo&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="YOLOv8" />
-    <img src="https://img.shields.io/badge/MediaPipe-Face%20Mesh-1E293B?logo=google&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="MediaPipe" />
-    <img src="https://img.shields.io/badge/Google%20Gemini-2.5%20%20%202.0%20Flash-1E293B?logo=googlegemini&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Google Gemini" />
-    <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-1E293B?logo=opencv&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="OpenCV" />
-    <img src="https://img.shields.io/badge/SQLAlchemy-SQLite-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="SQLAlchemy SQLite" />
+    <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/Flask-3.1.1-0F172A?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
+    <img src="https://img.shields.io/badge/YOLOv8-Ultralytics-06B6D4?style=for-the-badge&logo=yolo&logoColor=white" alt="YOLOv8" />
+    <img src="https://img.shields.io/badge/MediaPipe-Face%20Mesh-0097A7?style=for-the-badge&logo=google&logoColor=white" alt="MediaPipe" />
+    <img src="https://img.shields.io/badge/Google%20Gemini-2.5%20%20%202.0%20Flash-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+    <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+    <img src="https://img.shields.io/badge/SQLAlchemy-SQLite-2563EB?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLAlchemy SQLite" />
   </p>
 
   <!-- GitHub Dynamic Badges -->
   <p>
-    <img src="https://img.shields.io/github/stars/j-pushkaraj/EduSmart?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Stars" />
-    <img src="https://img.shields.io/github/forks/j-pushkaraj/EduSmart?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0&color=1E293B" alt="GitHub Forks" />
-    <img src="https://img.shields.io/github/repo-size/j-pushkaraj/EduSmart?style=flat-square&labelColor=090A0F&color=1E293B" alt="Repo Size" />
-    <img src="https://img.shields.io/github/last-commit/j-pushkaraj/EduSmart?style=flat-square&labelColor=090A0F&color=1E293B" alt="Last Commit" />
+    <img src="https://img.shields.io/github/stars/j-pushkaraj/EduSmart?style=for-the-badge&color=4338ca&logo=github" alt="GitHub Stars" />
+    <img src="https://img.shields.io/github/forks/j-pushkaraj/EduSmart?style=for-the-badge&color=2563eb&logo=github" alt="GitHub Forks" />
+    <img src="https://img.shields.io/github/repo-size/j-pushkaraj/EduSmart?style=for-the-badge&color=0891b2" alt="Repo Size" />
+    <img src="https://img.shields.io/github/last-commit/j-pushkaraj/EduSmart?style=for-the-badge&color=06b6d4" alt="Last Commit" />
   </p>
 
   <!-- Quick Anchor Nav Bar -->
@@ -35,11 +39,11 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="overview"></a>
-## Overview
+## 🌟 Overview
 
 **EduSmart** is a full-stack **AI-proctored online examination and adaptive remedial learning platform** built with Flask, Computer Vision, and Google Gemini. It unifies classroom management, real-time exam integrity monitoring, and post-test personalized remediation into a single closed-loop learning workflow.
 
@@ -47,11 +51,11 @@
 - **After Assessments:** Diagnoses incorrect and unattempted questions using **Google Gemini (`gemini-2.5-flash` & `gemini-2.0-flash`)** to extract weak topics, generate concise 5-bullet study notes, curate **YouTube Data API v3** video lessons with 2-line AI summaries, and build customized follow-up MCQ assignments that track measurable mastery improvement.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="features"></a>
-## Key Features
+## ✨ Key Features
 
 | Pillar | Capability | Implementation Details |
 | :--- | :--- | :--- |
@@ -63,11 +67,11 @@
 | 📊 **Educator Analytics Suite** | Class & Test Performance Intelligence | Computes average/high/low scores, learner categorization (`Fast`, `Average`, `Slow`), non-attempt tracking, improvement deltas, and remaining weak topics across the cohort. |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="architecture"></a>
-## System Architecture
+## 🏗️ System Architecture
 
 ```mermaid
 flowchart TD
@@ -112,39 +116,39 @@ flowchart TD
     TeacherBP -->|Cohort Reports and Metrics| ORM
     ORM --> TeacherUI
 
-    style Client fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style FlaskApp fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style AIVision fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
-    style ORM fill:#0b1120,stroke:#38bdf8,stroke-width:1.5px,color:#f8fafc
-    style YOLO fill:#171c2b,stroke:#a5b4fc,stroke-width:1.5px,color:#f8fafc
-    style FaceMesh fill:#0f172a,stroke:#64748b,stroke-width:1.5px,color:#f8fafc
-    style Gemini fill:#111827,stroke:#818cf8,stroke-width:1.5px,color:#f8fafc
-    style YouTube fill:#1e293b,stroke:#94a3b8,stroke-width:1.5px,color:#f8fafc
+    style Client fill:#eef2ff,stroke:#4338ca,stroke-width:2px,color:#1e1b4b
+    style FlaskApp fill:#eff6ff,stroke:#2563eb,stroke-width:2px,color:#1e3a8a
+    style AIVision fill:#ecfeff,stroke:#06b6d4,stroke-width:2px,color:#164e63
+    style ORM fill:#dbeafe,stroke:#1d4ed8,stroke-width:2px,color:#1e3a8a
+    style YOLO fill:#cffafe,stroke:#0891b2,stroke-width:2px,color:#164e63
+    style FaceMesh fill:#cffafe,stroke:#0891b2,stroke-width:2px,color:#164e63
+    style Gemini fill:#e0e7ff,stroke:#4338ca,stroke-width:2px,color:#312e81
+    style YouTube fill:#fee2e2,stroke:#dc2626,stroke-width:2px,color:#7f1d1d
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="tech-stack"></a>
-## Tech Stack
+## 🛠️ Tech Stack
 
 | Layer | Technology | Purpose |
 | :--- | :--- | :--- |
-| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-3.1.1-1E293B?logo=flask&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Jinja2](https://img.shields.io/badge/Jinja2-3.1.6-1E293B?logo=jinja&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Blueprint-modular HTTP server, templating, and REST/AJAX endpoints |
-| **Auth & Forms** | ![Flask-Login](https://img.shields.io/badge/Flask--Login-0.6.3-1E293B?style=flat-square&labelColor=090A0F) ![WTForms](https://img.shields.io/badge/Flask--WTF-1.2.2-1E293B?style=flat-square&labelColor=090A0F) | Role-based session management (`student` / `teacher`) and form handling |
-| **Database & Migrations** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0.41-1E293B?logo=sqlalchemy&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![SQLite](https://img.shields.io/badge/SQLite-Flask--Migrate-1E293B?logo=sqlite&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Relational schema for users, classes, tests, proctoring logs, analytics, and follow-ups |
-| **Computer Vision** | ![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8n-1E293B?logo=yolo&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![OpenCV](https://img.shields.io/badge/OpenCV-cv2-1E293B?logo=opencv&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![MediaPipe](https://img.shields.io/badge/MediaPipe-Face%20Mesh-1E293B?style=flat-square&labelColor=090A0F) | Real-time person/phone detection and 3D eye-gaze tracking on webcam frames |
-| **Generative AI** | ![Gemini](https://img.shields.io/badge/Google%20GenAI-Gemini%202.5%20%20%202.0%20Flash-1E293B?logo=googlegemini&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Weak-topic extraction, revision notes, video summaries, and remedial MCQ synthesis |
-| **Media & HTTP** | ![YouTube](https://img.shields.io/badge/YouTube-Data%20API%20v3-1E293B?logo=youtube&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![Requests](https://img.shields.io/badge/Requests-HTTP-1E293B?style=flat-square&labelColor=090A0F) | Curated educational video lookup for weak topics |
-| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.2-1E293B?logo=bootstrap&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) ![JavaScript](https://img.shields.io/badge/JavaScript-Canvas%20%26%20Fetch-1E293B?logo=javascript&style=flat-square&labelColor=090A0F&logoColor=E2E8F0) | Responsive exam arena, countdown timer, webcam capture, and educator analytics |
+| **Web Framework** | ![Flask](https://img.shields.io/badge/Flask-3.1.1-0F172A?style=flat-square&logo=flask&logoColor=white) ![Jinja2](https://img.shields.io/badge/Jinja2-3.1.6-B41717?style=flat-square&logo=jinja&logoColor=white) | Blueprint-modular HTTP server, templating, and REST/AJAX endpoints |
+| **Auth & Forms** | ![Flask-Login](https://img.shields.io/badge/Flask--Login-0.6.3-2563EB?style=flat-square) ![WTForms](https://img.shields.io/badge/Flask--WTF-1.2.2-1D4ED8?style=flat-square) | Role-based session management (`student` / `teacher`) and form handling |
+| **Database & Migrations** | ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-2.0.41-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-Flask--Migrate-003B57?style=flat-square&logo=sqlite&logoColor=white) | Relational schema for users, classes, tests, proctoring logs, analytics, and follow-ups |
+| **Computer Vision** | ![YOLOv8](https://img.shields.io/badge/Ultralytics-YOLOv8n-06B6D4?style=flat-square&logo=yolo&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-cv2-5C3EE8?style=flat-square&logo=opencv&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-Face%20Mesh-0097A7?style=flat-square) | Real-time person/phone detection and 3D eye-gaze tracking on webcam frames |
+| **Generative AI** | ![Gemini](https://img.shields.io/badge/Google%20GenAI-Gemini%202.5%20%20%202.0%20Flash-4285F4?style=flat-square&logo=googlegemini&logoColor=white) | Weak-topic extraction, revision notes, video summaries, and remedial MCQ synthesis |
+| **Media & HTTP** | ![YouTube](https://img.shields.io/badge/YouTube-Data%20API%20v3-FF0000?style=flat-square&logo=youtube&logoColor=white) ![Requests](https://img.shields.io/badge/Requests-HTTP-2563EB?style=flat-square) | Curated educational video lookup for weak topics |
+| **Frontend UI** | ![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3.2-7952B3?style=flat-square&logo=bootstrap&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-Canvas%20%26%20Fetch-F7DF1E?style=flat-square&logo=javascript&logoColor=black) | Responsive exam arena, countdown timer, webcam capture, and educator analytics |
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="getting-started"></a>
-## Getting Started
+## 🚀 Getting Started
 
 ### Prerequisites
 - **Python 3.10+**
@@ -191,11 +195,11 @@ Open your browser at **`http://127.0.0.1:5000`**.
 > `yolov8n.pt` (pre-trained Ultralytics YOLOv8 nano weights) is included in the repository root and loaded lazily on the first proctoring frame.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="structure"></a>
-## Project Structure
+## 📂 Project Structure
 
 ```text
 EduSmart/
@@ -226,11 +230,11 @@ EduSmart/
 ```
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
 <a id="routes"></a>
-## Routes & Database Modules
+## 🗺️ Routes & Database Modules
 
 <details>
 <summary><strong>Click to expand Blueprint Routes & Core Data Models</strong></summary>
@@ -266,17 +270,17 @@ EduSmart/
 </details>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg" width="100%" alt="" />
+  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/divider.svg?v=3" width="100%" alt="" />
 </div>
 
-## Author
+## 👤 Author
 
 <div align="center">
   <strong>Pushkaraj Joshi</strong><br />
   <a href="https://github.com/j-pushkaraj">
-    <img src="https://img.shields.io/badge/GitHub-j--pushkaraj-1E293B?logo=github&style=flat-square&labelColor=090A0F&logoColor=E2E8F0" alt="Pushkaraj Joshi GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-j--pushkaraj-4338ca?style=for-the-badge&logo=github&logoColor=white" alt="Pushkaraj Joshi GitHub" />
   </a>
 
   <br /><br />
-  <img src="https://raw.githubusercontent.com/j-pushkaraj/j-pushkaraj/main/assets/footer.svg" width="100%" alt="EduSmart Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4338ca,50:2563eb,100:06b6d4&height=110&section=footer" width="100%" alt="EduSmart Footer" />
 </div>
